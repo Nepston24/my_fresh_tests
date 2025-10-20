@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Playwright
+node_modules/
+playwright-report/
+test-results/
+allure-results/
+
+# GitHub Runner
+actions-runner/
+.runner/
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
